@@ -1,0 +1,6 @@
+{
+  "name": "Campus Unfiltered",
+  "description": "Real Seniors. Honest Opinions. Smarter College Decisions. Discover verified Indian college reviews, community discussions, and direct 1-on-1 counselling with real college seniors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
